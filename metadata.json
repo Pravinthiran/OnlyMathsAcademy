@@ -1,0 +1,6 @@
+{
+  "name": "Only Maths Academy",
+  "description": "Premium, affordable online and physical mathematics tuition for Form 1 to Form 5 students in Malaysia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

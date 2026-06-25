@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom colors for Vibrant Palette - Royal Blue & energetic Amber */
+  --color-primary-light: #eff6ff; /* light blue-50 */
+  --color-primary: #1e3a8a; /* Blue 900 */
+  --color-primary-dark: #172554; /* Blue 950 */
+  --color-primary-deep: #1e3a8a; /* Blue 900 */
+  --color-gold-light: #fef3c7; /* Amber 100 */
+  --color-gold: #f59e0b; /* Amber 500 */
+  --color-gold-dark: #b45309; /* Amber 700 */
+  --color-gold-hover: #fbbf24; /* Amber 400 */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
